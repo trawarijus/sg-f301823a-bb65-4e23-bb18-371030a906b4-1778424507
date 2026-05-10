@@ -4,6 +4,7 @@ import { TrustStrip } from "@/components/TrustStrip";
 import { ProblemSolution } from "@/components/ProblemSolution";
 import { TalentGrid } from "@/components/TalentGrid";
 import { Timeline } from "@/components/Timeline";
+import { FAQ } from "@/components/FAQ";
 import { ContactForm } from "@/components/ContactForm";
 import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -26,6 +27,7 @@ export default function Home() {
           <ProblemSolution />
           <TalentGrid />
           <Timeline />
+          <FAQ />
           <ContactForm />
         </main>
         <Footer />

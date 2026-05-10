@@ -28,6 +28,7 @@ Shape language: 32px border-radius on all containers, arch-shaped image masks, c
 - Problem/Solution dual cards
 - Bento-style talent grid (10 development areas, hover lift)
 - Vertical timeline (4-step onboarding process)
+- FAQ section with 10 collapsible questions (Accordion component)
 - Contact form with date picker + Google Maps embed
 - Minimal footer with social links
 - Floating WhatsApp button

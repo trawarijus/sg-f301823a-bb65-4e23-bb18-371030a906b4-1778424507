@@ -13,10 +13,10 @@ position: 2
 Collapsible FAQ section with 8-10 questions addressing common parent concerns: program details, age groups, hours, pricing, trial visits, NTC methodology, qualifications, safety. Uses shadcn Accordion. Positioned before Contact Form section.
 
 ## Checklist
-- [ ] Create FAQ component with 8-10 questions using Accordion
-- [ ] Style with design system (Fredoka headings, Nunito body, 32px radius)
-- [ ] Add section to index.tsx before ContactForm
-- [ ] Update project.md features list
+- [x] Create FAQ component with 8-10 questions using Accordion
+- [x] Style with design system (Fredoka headings, Nunito body, 32px radius)
+- [x] Add section to index.tsx before ContactForm
+- [x] Update project.md features list
 
 ## Acceptance
 - FAQ section appears in preview with expandable questions
