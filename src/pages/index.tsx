@@ -1,12 +1,36 @@
-import React from 'react'
+import { Header } from "@/components/Header";
+import { Hero } from "@/components/Hero";
+import { TrustStrip } from "@/components/TrustStrip";
+import { ProblemSolution } from "@/components/ProblemSolution";
+import { TalentGrid } from "@/components/TalentGrid";
+import { Timeline } from "@/components/Timeline";
+import { ContactForm } from "@/components/ContactForm";
+import { Footer } from "@/components/Footer";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { SEO } from "@/components/SEO";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background flex items-center justify-center">
-      <div className="text-center space-y-4">
-        <h1 className="text-4xl font-bold text-foreground">Hello World</h1>
-        <p className="text-lg text-muted-foreground">This is going to be your softgen app, start by describing your project.</p>
+    <>
+      <SEO 
+        title="Talenta Kids - Premium Child Development Center in Prishtina"
+        description="Research-backed NTC methodology combined with Montessori principles for children ages 3-12. Build focus, confidence, and natural talents through daily structured activities."
+        image="/og-image.png"
+      />
+      
+      <div className="min-h-screen">
+        <Header />
+        <main>
+          <Hero />
+          <TrustStrip />
+          <ProblemSolution />
+          <TalentGrid />
+          <Timeline />
+          <ContactForm />
+        </main>
+        <Footer />
+        <WhatsAppButton />
       </div>
-    </main>
-  )
+    </>
+  );
 }
